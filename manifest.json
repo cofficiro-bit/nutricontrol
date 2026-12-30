@@ -1,0 +1,20 @@
+{
+  "name": "NutriControl — Alimentación y Dietas",
+  "short_name": "NutriControl",
+  "description": "Control personal de comidas diarias, calorías, macronutrientes, hidratación, peso y planes de dieta.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f8f7",
+  "theme_color": "#0f766e",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
